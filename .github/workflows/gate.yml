@@ -18,7 +18,7 @@ permissions:
 
 jobs:
   nebensound:
-    uses: Nebensound/pipeline/.github/workflows/nebensound.yml@3143aab2894af272a71c7b17c0d31a77e1027ab0 # the cut of the check jobs
+    uses: Nebensound/pipeline/.github/workflows/nebensound.yml@01901fa4cad266521ac7e195e3510a88e0c106fc # fault: an empty matrix of the checks
     permissions:
       contents: write
       pull-requests: read
