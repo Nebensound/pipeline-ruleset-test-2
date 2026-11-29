@@ -18,7 +18,7 @@ permissions:
 
 jobs:
   nebensound:
-    uses: Nebensound/pipeline/.github/workflows/nebensound.yml@7dc7fffb427e121a3f666eea6520169dd89d33b8 # fault: the jobs of the checks are skipped
+    uses: Nebensound/pipeline/.github/workflows/nebensound.yml@6cb398861cc9b32aa3c596d7902b4d991e8b4336 # the cut of the check jobs
     permissions:
       contents: write
       pull-requests: read
