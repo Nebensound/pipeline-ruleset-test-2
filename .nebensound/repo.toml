@@ -11,7 +11,7 @@ pipeline = "none"
 # A program whose release carries its archives.
 [component.app]
 path = "app"
-pipeline = "rust-binary-unknown"
+pipeline = "rust-binary"
 
 # A small site, checked by the stylesheet and the HTML check, which only read.
 [component.web]
