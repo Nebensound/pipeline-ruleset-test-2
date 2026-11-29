@@ -18,7 +18,7 @@ permissions:
 
 jobs:
   nebensound:
-    uses: Nebensound/pipeline/.github/workflows/nebensound.yml@3143aab2894af272a71c7b17c0d31a77e1027ab0 # form (c): pruned
+    uses: Nebensound/pipeline/.github/workflows/nebensound.yml@40c85450a29ef3ecd29f6e3c449560991ee9ba91 # form (a): what Cargo downloads
     permissions:
       contents: write
       pull-requests: read
