@@ -18,7 +18,7 @@ permissions:
 
 jobs:
   nebensound:
-    uses: Nebensound/pipeline/.github/workflows/nebensound.yml@b6dc2f56f5e7c7042c1e2caacda814cd892e1d6a # 2026-11-25
+    uses: Nebensound/pipeline/.github/workflows/nebensound.yml@3143aab2894af272a71c7b17c0d31a77e1027ab0 # form (c): pruned
     permissions:
       contents: write
       pull-requests: read
