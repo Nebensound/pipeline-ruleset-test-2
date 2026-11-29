@@ -13,11 +13,6 @@ pipeline = "none"
 path = "app"
 pipeline = "rust-binary"
 
-# A uv project, checked by the Python check, which runs its code.
-[component.py]
-path = "py"
-pipeline = { check = ["python"] }
-
 # A small site, checked by the stylesheet and the HTML check, which only read.
 [component.web]
 path = "web"
