@@ -12,13 +12,16 @@ on:
       - main
       - pre
       - pre-*
+  schedule:
+    - cron: "23 4 * * 1"
+  workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
   nebensound:
-    uses: Nebensound/pipeline/.github/workflows/nebensound.yml@b6dc2f56f5e7c7042c1e2caacda814cd892e1d6a # 2026-11-25
+    uses: Nebensound/pipeline/.github/workflows/nebensound.yml@v0.0.97
     permissions:
       contents: write
       pull-requests: read
@@ -26,3 +29,6 @@ jobs:
       packages: write
       attestations: write
       deployments: write
+      pages: write
+      actions: read
+    secrets: inherit
