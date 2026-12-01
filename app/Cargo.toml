@@ -4,3 +4,6 @@ edition = "2024"
 description = "A program for measuring the release assets of the pipeline."
 license = "MIT"
 publish = false
+
+[dependencies]
+cfg-if = { git = "https://github.com/rust-lang/cfg-if", tag = "v1.0.4" }
