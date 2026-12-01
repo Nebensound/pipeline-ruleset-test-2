@@ -4,3 +4,6 @@
 fn main() {
     println!("{}", app::version());
 }
+
+#[cfg(target_os = "macos")]
+compile_error!("measurement: this program does not build on macOS");
